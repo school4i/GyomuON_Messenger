@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="교무ON 메신저 Windows용 설치 파일을 받고 교내 주소로 로그인해 학교 공지, 미제출 알림, 오늘의 브리핑을 확인하는 방법">
+<title>교무ON 메신저 | 교직원 설치·사용 안내</title>
+<link rel="stylesheet" href="./guide.css">
+</head>
+<body id="top">
+<a class="skip" href="#download">다운로드로 건너뛰기</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#5932cc"/><path d="M9 11a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-7l-6 5v-5a3 3 0 0 1-2-3Z" fill="#fff"/><path d="M14 14h8m-8 4h5" stroke="#5932cc" stroke-width="2" stroke-linecap="round"/><circle cx="28" cy="8" r="5" fill="#6eebbc" stroke="#5932cc" stroke-width="2"/></svg>교무ON 메신저</a>
+<nav aria-label="사용 설명서"><a href="#install">설치</a><a href="#login">로그인</a><a href="#use">사용법</a><a href="#settings">알림 설정</a><a href="#help">문제 해결</a></nav>
+</div></header>
+<main>
+<section class="hero" id="download"><div class="wrap split">
+<div>
+<span class="eyebrow">교직원용 &nbsp; / &nbsp; Windows</span>
+<h1>교무ON 메신저<br>설치하기</h1>
+<p>교내 PC에서 학교 공지와 보결 변경을 알림으로 받고,<br class="wide"> 오늘의 일과와 미제출 업무를 확인하세요.</p>
+<a class="cta" href="https://github.com/school4i/GyomuON_Messenger/releases/download/1.0.0/GyomuON_Messenger_Setup_1.0.0.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>메신저 다운로드 <small>ZIP · 2.1 MB</small></a>
+<p class="meta">v1.0.0 &nbsp; · &nbsp; <a href="https://github.com/school4i/GyomuON_Messenger/releases/latest" target="_blank" rel="noopener noreferrer">GitHub에서 최신 버전 확인 ↗</a></p>
+</div>
+<aside class="ready">
+<h2>시작 전에 준비하세요</h2>
+<ul><li><b>학교에서 받은 교무ON 접속 주소</b><span>주소 끝의 포트 번호까지 필요합니다.</span></li>
+<li><b>교무ON 아이디와 비밀번호</b><span>학교에서 사용하는 웹 계정과 같습니다.</span></li>
+<li><b>교내 네트워크 연결</b><span>파일 다운로드에는 인터넷이, 로그인과 알림 수신에는 학교 서버 연결이 필요합니다.</span></li></ul>
+</aside></div></section>
+
+<div class="wrap guide">
+<section id="install"><div class="heading"><span>01</span><h2>압축을 풀고 설치하기</h2></div>
+<ol class="steps">
+<li><h3>내려받은 ZIP을 찾습니다.</h3>
+<p>위의 <a href="#download">메신저 다운로드</a>를 누르고 브라우저에서 <kbd>Ctrl</kbd> + <kbd>J</kbd>를 누릅니다. 다운로드 목록에서 아래 파일 옆의 폴더 아이콘이나 <b>폴더에 표시</b>를 선택하세요.</p>
+<code class="file">GyomuON_Messenger_Setup_1.0.0.zip</code>
+<p>GitHub 화면에서 직접 받을 때는 <b>Assets</b>를 펼치고 이름이 <code>GyomuON_Messenger_Setup_</code>으로 시작하는 ZIP을 선택하세요. <code>Source code</code>는 개발용입니다.</p></li>
+<li><h3>파일 탐색기에서 압축을 풉니다.</h3>
+<p>ZIP 파일을 마우스 오른쪽 버튼으로 클릭해 <b>모두 압축 풀기 → 압축 풀기</b>를 선택합니다. 새로 생긴 폴더를 열고 아래 파일을 두 번 클릭합니다.</p>
+<code class="file exe">GyomuON_Messenger_Setup.exe</code>
+<p>확장자가 숨겨져 있다면 파일 이름 옆의 유형이 ‘응용 프로그램’인지 확인하세요.</p></li>
+<li><h3>설치할 사용자를 선택합니다.</h3>
+<p>설치 모드 선택 창이 나타나면 내 Windows 계정에서만 쓸 때는 <b>개인 사용자용으로 설치</b>를 선택합니다. 여러 Windows 계정에서 함께 쓰는 경우에는 학교 담당자와 상의해 <b>전체 사용자용으로 설치</b>를 선택하세요. 이때 관리자 권한이 필요합니다.</p></li>
+<li><h3>설치를 마치고 메신저를 엽니다.</h3><p>설치 위치를 확인하고 필요하면 바탕 화면 바로 가기를 선택하세요. <b>설치 → 교무ON 메신저 실행 → 완료</b> 순서로 진행합니다. 창이 뜨지 않으면 시작 메뉴에서 ‘교무ON 메신저’를 검색하거나 작업 표시줄의 숨겨진 아이콘을 확인하세요.</p></li>
+</ol>
+<div class="note"><b>설치가 차단되나요?</b> 학교 보안 설정을 유지하고 담당자에게 파일명과 경고 내용을 알려 주세요. 교직원 PC에는 메신저만 설치하면 됩니다.</div>
+</section>
+
+<section id="login"><div class="heading"><span>02</span><h2>학교 주소로 처음 로그인하기</h2></div>
+<div class="pair"><div>
+<h3>교무ON 서버 주소</h3>
+<p>학교 담당자가 안내한 교내 접속 주소를 붙여 넣으세요. 앞의 <code>http://</code>와 끝의 <code>:8080</code> 등 포트 번호까지 학교에서 받은 그대로 입력합니다.</p>
+<p class="example">입력 예시 &nbsp; <code>http://192.168.0.10:8080</code></p>
+<p><b>그림에 보이는 <code>localhost</code>는 현재 PC를 뜻합니다.</b> 선생님 PC에서는 지우고 학교 주소로 바꿔 주세요. 위 숫자도 설명용 예시입니다.</p>
+<h3>아이디(이름)와 비밀번호</h3>
+<p>교무ON 웹에서 쓰는 계정을 입력하고 <b>로그인</b>을 누릅니다. 학교명과 본인 이름, 초록색 <b>실시간 알림 수신 중</b> 표시를 확인하면 연결이 완료됩니다.</p>
+<h3>내 PC에서만 선택할 항목</h3>
+<p>다음에 계정을 다시 입력하지 않으려면 <b>아이디/암호 저장</b>과 <b>자동 로그인</b>을 선택합니다. Windows 로그인 때마다 열려면 <b>윈도우 시작 시 자동 실행</b>도 체크하세요. 공용 PC에서는 세 항목을 해제하세요.</p>
+</div>
+<figure><a href="./images/login.png" target="_blank" rel="noopener"><img src="./images/login.png" width="410" height="560" alt="메신저 로그인 창의 서버 주소, 아이디, 비밀번호와 자동 실행 선택란"></a><figcaption>로그인 창 · 그림을 눌러 확대</figcaption></figure>
+</div></section>
+
+<section id="use"><div class="heading"><span>03</span><h2>알림 확인과 오늘의 브리핑</h2></div>
+<div class="pair">
+<div><h3>메신저 첫 화면</h3>
+<dl><dt>최근알림</dt><dd>새 공지, 일과 변경, 보결 배정 등을 확인합니다. 알림을 누르면 종류에 따라 안내창이나 연결된 자료가 열립니다.</dd>
+<dt>미제출</dt><dd>내가 아직 제출하지 않은 항목을 확인하고 해당 업무를 엽니다. 제출 후에는 새로고침해 목록을 다시 확인하세요.</dd>
+<dt>각종링크</dt><dd>학교에서 등록한 업무용 사이트를 엽니다.</dd>
+<dt>교무ON 열기</dt><dd>기본 브라우저에서 학교 포털을 열어 업무를 계속합니다. 메신저에서 로그인한 계정으로 연결됩니다.</dd>
+<dt>로그아웃</dt><dd>계정을 바꾸거나 공용 PC 사용을 마칠 때 누릅니다. 함께 열어 둔 웹에서도 로그아웃하세요.</dd></dl>
+</div><figure><a href="./images/inbox.png" target="_blank" rel="noopener"><img loading="lazy" src="./images/inbox.png" width="410" height="680" alt="최근알림, 미제출, 각종링크와 창 하단의 교무ON 열기, 오늘의 브리핑, 로그아웃"></a><figcaption>알림 수신 화면 · 예시 학교와 계정</figcaption></figure>
+</div>
+<div class="pair second"><div>
+<h3>아침에 확인할 세 가지</h3>
+<p>메신저 하단에서 <b>오늘의 브리핑</b>을 누릅니다.</p>
+<ol><li><b>전체 공지와 오늘의 일과</b>에서 회의 시각과 일정 변경을 확인하세요. 학교에서 사용 중이면 날씨·기온과 미세먼지도 표시됩니다.</li>
+<li><b>오늘의 보결 현황</b>에서 ‘본인’ 표시가 있는 학반과 교시를 확인하세요.</li>
+<li><b>확인해야 할 일</b>에서 미제출 자료나 참여할 게시물을 확인하고 해당 작업을 엽니다.</li></ol>
+<p>열어 둔 창에 이전 일정이 보이면 닫은 뒤 <b>오늘의 브리핑</b>을 다시 누르세요.</p>
+</div><figure><a href="./images/briefing.png" target="_blank" rel="noopener"><img loading="lazy" src="./images/briefing.png" width="560" height="680" alt="오늘의 브리핑에서 공지, 일과 안내, 보결 현황, 확인해야 할 일을 보는 예"></a><figcaption>오늘의 브리핑 · 표시 내용은 학교 설정에 따라 달라집니다.</figcaption></figure></div>
+</section>
+
+<section id="settings"><div class="heading"><span>04</span><h2>수업 시간에 알림 조정하기</h2></div>
+<p>오른쪽 위 <b>⚙ 설정</b>을 열고 원하는 항목을 조정한 뒤 <b>설정 저장</b>을 누르세요.</p>
+<dl class="prefs">
+<dt>알림 확인 간격</dt><dd>기본 1분이며 1~60분으로 설정할 수 있습니다. 새 자료를 바로 확인하려면 메인 창 위쪽의 새로고침을 누르세요.</dd>
+<dt>알림창 자동 닫기</dt><dd>체크하면 3~60초 중 설정한 시간 뒤에 닫힙니다. 직접 닫을 때까지 띄워 두려면 체크를 해제합니다.</dd>
+<dt>알림 제외 시간</dt><dd>예를 들어 1교시 동안 알림을 멈추려면 시작 09:00과 종료 09:40을 지정하고 <b>시간 추가</b>를 누르세요. 다른 교시도 같은 방법으로 추가하거나, 목록에서 골라 <b>선택한 시간 삭제</b>를 누릅니다.</dd>
+</dl>
+<div class="note"><b>창을 닫아도 알림은 계속됩니다.</b> ×를 누르면 작업 표시줄 오른쪽의 숨겨진 아이콘 영역으로 들어갑니다. 다시 열려면 메신저 아이콘을 두 번 클릭하세요. 완전히 끝내려면 아이콘을 우클릭하고 <b>종료</b>를 누릅니다.</div></section>
+
+<section id="help"><div class="heading"><span>05</span><h2>문제 해결과 업데이트</h2></div>
+<details open><summary>‘서버 연결 대기 중’이라고 나옵니다.</summary><p>교내망에 연결한 뒤 브라우저에서 학교 주소를 엽니다. 웹도 열리지 않으면 주소와 서버 운영 여부를 담당자에게 확인하세요. 메신저는 대기 중 2분 간격으로 재접속합니다. 주소를 잘못 입력했다면 수정한 후 다시 로그인하세요.</p></details>
+<details><summary>웹은 열리지만 로그인이 안 됩니다.</summary><p>같은 주소에서 교무ON 웹 계정으로 로그인되는지 확인하세요. 저장된 비밀번호가 바뀌었다면 새 비밀번호를 다시 입력합니다. 비밀번호를 모르면 학교 관리자에게 초기화를 요청하세요.</p></details>
+<details><summary>알림이 뜨지 않습니다.</summary><p>작업 표시줄에서 메신저를 다시 열어 연결 상태와 최근알림을 확인하세요. ⚙ 설정에서 알림 제외 시간과 확인 간격을 점검하고, 미제출 등 본인에게 해당하는 항목인지 확인하세요.</p></details>
+<details><summary>다음 버전은 어떻게 설치하나요?</summary><p>트레이 아이콘을 우클릭해 <b>업데이트 확인</b>을 누르거나 <a href="https://github.com/school4i/GyomuON_Messenger/releases/latest" target="_blank" rel="noopener noreferrer">최신 배포 페이지</a>를 여세요. 새 설치 ZIP을 받아서 메신저를 종료한 뒤 <a href="#install">설치 절차</a>를 반복합니다. 설치 대상이 나오면 기존과 같은 대상을 선택하세요.</p></details>
+<p class="support">접속 주소·계정은 학교 담당자에게 문의하세요. 프로그램 오류나 기능 제안은 <a href="mailto:colorstar2015@gmail.com?subject=교무ON%20메신저%20문의">colorstar2015@gmail.com</a>으로 보내 주세요. 화면을 보낼 때는 비밀번호, 교내 주소, 학생·교직원 정보를 가려 주세요.</p>
+</section>
+</div></main>
+<footer><div class="wrap"><span>교무ON 메신저 &nbsp; · &nbsp; 교직원용 안내서</span><a href="#top">맨 위로 ↑</a></div></footer>
+</body></html>
